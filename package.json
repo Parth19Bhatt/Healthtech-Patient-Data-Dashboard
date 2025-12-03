@@ -1,0 +1,13 @@
+{
+  "name": "final-assignment-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "frontend": "npm --prefix frontend run dev",
+    "backend": "python app.py",
+    "start": "npx concurrently \"python app.py\" \"npm --prefix frontend run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
